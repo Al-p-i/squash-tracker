@@ -1,6 +1,3 @@
-data/raw_videos/
-data/frames/
-data/label_exports/
-data/exports/
-data/cache/
-data/tmp/
+data/
+.venv/
+venv/
